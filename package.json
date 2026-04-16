@@ -14,15 +14,14 @@
   },
   "dependencies": {
     "@prisma/client": "^5.13.0",
-    "next": "^14.2.3",
-    "nodemailer": "^6.9.13",
+    "next": "^15.5.15",
+    "nodemailer": "^7.0.11",
     "stripe": "^15.7.0"
   },
   "devDependencies": {
     "@types/node": "^20.12.7",
-    "@types/nodemailer": "^6.4.14",
-    "@types/react": "^18.3.1",
-    "@types/react-dom": "^18.3.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
     "prisma": "^5.13.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.4.5"
